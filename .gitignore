@@ -1,0 +1,9 @@
+node_modules/
+build/
+*.obj
+*.node
+*.exe
+*.zj
+test_large.json
+output.zj
+.DS_Store

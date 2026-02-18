@@ -1,0 +1,29 @@
+{
+    "name": "zjson-core",
+    "version": "1.0.1",
+    "description": "High-Efficiency Binary JSON with Tiny Pointers (C Version)",
+    "main": "index.js",
+    "scripts": {
+        "install": "node-gyp rebuild",
+        "test": "node test.js",
+        "bench": "node bench.js"
+    },
+    "keywords": [
+        "json",
+        "binary",
+        "tiny-pointers",
+        "compression",
+        "low-latency",
+        "quanta-magazine"
+    ],
+    "author": "idoarb (Engineered by Humans, Built by AI)",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/idoarb/Umega.git"
+    },
+    "gypfile": true,
+    "dependencies": {
+        "bindings": "^1.5.0"
+    }
+}
